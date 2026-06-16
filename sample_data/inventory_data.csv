@@ -1,0 +1,76 @@
+item_id,item_name,category,warehouse,region,stock_quantity,reorder_level,unit_cost,supplier_name,last_restock_date,stock_status
+ITM-0001,Cable Bundle 1,Software Kits,Bangalore WH,South,178,56,27361.35,Vector Components,2026-01-25,Healthy
+ITM-0002,Laptop Dock 2,Furniture,Kolkata WH,East,155,83,12578.51,Vector Components,2026-05-21,Healthy
+ITM-0003,Laptop Dock 3,Hardware,Kolkata WH,East,45,70,23457.17,PrimeSource,2026-02-09,Low Stock
+ITM-0004,Tablet Case 4,Packaging,Bangalore WH,South,131,40,4060.15,PrimeSource,2026-05-10,Healthy
+ITM-0005,Barcode Scanner 5,Hardware,Mumbai WH,West,96,43,16698.46,Orbit Traders,2026-01-16,Healthy
+ITM-0006,Server Rail 6,Hardware,Delhi WH,North,70,57,15099.19,Delta Supplies,2026-05-30,Healthy
+ITM-0007,USB Hub 7,Consumables,Bangalore WH,South,159,32,25664.52,Vector Components,2026-03-26,Healthy
+ITM-0008,Thermal Printer 8,Hardware,Hyderabad WH,South,42,76,22353.27,Delta Supplies,2026-03-10,Low Stock
+ITM-0009,Barcode Scanner 9,Furniture,Mumbai WH,West,38,43,19037.51,Vector Components,2026-05-07,Low Stock
+ITM-0010,USB Hub 10,Packaging,Mumbai WH,West,10,75,17332.21,Delta Supplies,2026-04-02,Low Stock
+ITM-0011,Toner Cartridge 11,Software Kits,Delhi WH,North,170,31,16553.24,Vector Components,2026-01-28,Healthy
+ITM-0012,Office Chair 12,Hardware,Hyderabad WH,South,113,74,4561.21,Delta Supplies,2026-02-01,Healthy
+ITM-0013,Barcode Scanner 13,Consumables,Delhi WH,North,86,22,15382.23,Vector Components,2026-04-27,Healthy
+ITM-0014,Toner Cartridge 14,Hardware,Mumbai WH,West,22,69,3057.33,Orbit Traders,2026-04-14,Low Stock
+ITM-0015,Office Chair 15,Furniture,Delhi WH,North,66,71,11914.11,Vector Components,2026-04-12,Low Stock
+ITM-0016,POS Stand 16,Software Kits,Mumbai WH,West,47,26,22419.89,Orbit Traders,2026-01-14,Healthy
+ITM-0017,Access Point 17,Software Kits,Delhi WH,North,56,58,22233.51,PrimeSource,2026-04-10,Low Stock
+ITM-0018,Laptop Dock 18,Hardware,Delhi WH,North,16,27,1213.12,Metro Industrial,2026-05-11,Low Stock
+ITM-0019,Office Chair 19,Spare Parts,Hyderabad WH,South,28,84,7840.96,Orbit Traders,2026-04-25,Low Stock
+ITM-0020,Laptop Dock 20,Hardware,Kolkata WH,East,63,39,20063.96,Delta Supplies,2026-05-25,Healthy
+ITM-0021,Packaging Box 21,Packaging,Hyderabad WH,South,51,73,3409.32,Orbit Traders,2026-04-07,Low Stock
+ITM-0022,Monitor Arm 22,Furniture,Bangalore WH,South,80,62,4204.85,Metro Industrial,2026-02-08,Healthy
+ITM-0023,Laptop Dock 23,Hardware,Delhi WH,North,60,45,7973.96,Vector Components,2026-01-19,Healthy
+ITM-0024,Access Point 24,Software Kits,Kolkata WH,East,36,63,730.25,Orbit Traders,2026-05-02,Low Stock
+ITM-0025,Service Toolkit 25,Packaging,Delhi WH,North,145,56,8837.71,PrimeSource,2026-04-24,Healthy
+ITM-0026,Office Chair 26,Packaging,Mumbai WH,West,140,82,20752.65,Metro Industrial,2026-05-28,Healthy
+ITM-0027,Service Toolkit 27,Consumables,Bangalore WH,South,44,47,23439.18,Metro Industrial,2026-01-07,Low Stock
+ITM-0028,Router Kit 28,Software Kits,Bangalore WH,South,167,31,28083.91,Metro Industrial,2026-05-13,Healthy
+ITM-0029,USB Hub 29,Packaging,Bangalore WH,South,43,52,12207.32,Delta Supplies,2026-03-29,Low Stock
+ITM-0030,Monitor Arm 30,Packaging,Kolkata WH,East,177,76,4358.62,Vector Components,2026-04-02,Healthy
+ITM-0031,Cable Bundle 31,Packaging,Mumbai WH,West,25,66,20035.98,PrimeSource,2026-03-25,Low Stock
+ITM-0032,Cable Bundle 32,Packaging,Mumbai WH,West,60,46,5559.53,Vector Components,2026-04-22,Healthy
+ITM-0033,Service Toolkit 33,Hardware,Delhi WH,North,134,57,27053.53,Vector Components,2026-02-03,Healthy
+ITM-0034,Thermal Printer 34,Consumables,Delhi WH,North,35,47,26771.87,Metro Industrial,2026-05-10,Low Stock
+ITM-0035,Packaging Box 35,Furniture,Delhi WH,North,127,53,5673.82,Vector Components,2026-01-28,Healthy
+ITM-0036,Tablet Case 36,Packaging,Hyderabad WH,South,13,66,9098.97,Vector Components,2026-01-25,Low Stock
+ITM-0037,Packaging Box 37,Furniture,Delhi WH,North,13,70,12771.67,PrimeSource,2026-05-24,Low Stock
+ITM-0038,Service Toolkit 38,Consumables,Kolkata WH,East,2,33,14100.61,Delta Supplies,2026-03-15,Low Stock
+ITM-0039,Toner Cartridge 39,Hardware,Bangalore WH,South,114,46,19546.83,Metro Industrial,2026-04-20,Healthy
+ITM-0040,Access Point 40,Hardware,Kolkata WH,East,47,38,2758.6,Vector Components,2026-01-11,Healthy
+ITM-0041,Laptop Dock 41,Consumables,Bangalore WH,South,47,61,10447.22,Vector Components,2026-02-01,Low Stock
+ITM-0042,Laptop Dock 42,Consumables,Kolkata WH,East,15,79,20015.03,Orbit Traders,2026-01-27,Low Stock
+ITM-0043,Laptop Dock 43,Packaging,Delhi WH,North,62,47,1553.38,Delta Supplies,2026-01-26,Healthy
+ITM-0044,Office Chair 44,Furniture,Mumbai WH,West,18,23,19195.18,Orbit Traders,2026-03-08,Low Stock
+ITM-0045,Cable Bundle 45,Software Kits,Mumbai WH,West,23,70,17986.13,Vector Components,2026-05-06,Low Stock
+ITM-0046,Toner Cartridge 46,Packaging,Hyderabad WH,South,160,72,19065.67,PrimeSource,2026-04-06,Healthy
+ITM-0047,Packaging Box 47,Consumables,Hyderabad WH,South,113,46,23810.22,PrimeSource,2026-01-05,Healthy
+ITM-0048,Laptop Dock 48,Furniture,Hyderabad WH,South,112,39,5458.18,Delta Supplies,2026-01-20,Healthy
+ITM-0049,Barcode Scanner 49,Hardware,Kolkata WH,East,118,29,1005.54,Vector Components,2026-05-09,Healthy
+ITM-0050,USB Hub 50,Hardware,Hyderabad WH,South,59,70,7232.65,Vector Components,2026-01-27,Low Stock
+ITM-0051,Laptop Dock 51,Furniture,Kolkata WH,East,33,31,17257.32,Delta Supplies,2026-04-21,Healthy
+ITM-0052,Toner Cartridge 52,Consumables,Bangalore WH,South,51,28,3335.35,Metro Industrial,2026-04-21,Healthy
+ITM-0053,Toner Cartridge 53,Furniture,Hyderabad WH,South,91,22,9448.37,Vector Components,2026-04-19,Healthy
+ITM-0054,Laptop Dock 54,Furniture,Hyderabad WH,South,2,22,741.39,Delta Supplies,2026-04-20,Low Stock
+ITM-0055,Monitor Arm 55,Hardware,Mumbai WH,West,137,52,10448.27,Vector Components,2026-01-09,Healthy
+ITM-0056,Cable Bundle 56,Spare Parts,Bangalore WH,South,77,70,21614.43,Delta Supplies,2026-04-01,Healthy
+ITM-0057,Barcode Scanner 57,Packaging,Bangalore WH,South,138,47,9723.54,Metro Industrial,2026-04-25,Healthy
+ITM-0058,Access Point 58,Furniture,Mumbai WH,West,126,34,27398.37,Delta Supplies,2026-04-24,Healthy
+ITM-0059,Thermal Printer 59,Software Kits,Kolkata WH,East,122,75,19274.43,Vector Components,2026-03-08,Healthy
+ITM-0060,Access Point 60,Spare Parts,Kolkata WH,East,26,72,8549.39,Metro Industrial,2026-05-11,Low Stock
+ITM-0061,Server Rail 61,Packaging,Hyderabad WH,South,141,76,20993.85,PrimeSource,2026-04-14,Healthy
+ITM-0062,Cable Bundle 62,Hardware,Bangalore WH,South,161,22,5189.46,Orbit Traders,2026-03-31,Healthy
+ITM-0063,Office Chair 63,Furniture,Hyderabad WH,South,33,60,12795.61,PrimeSource,2026-05-29,Low Stock
+ITM-0064,Router Kit 64,Furniture,Bangalore WH,South,162,54,9233.08,Metro Industrial,2026-01-03,Healthy
+ITM-0065,Laptop Dock 65,Spare Parts,Hyderabad WH,South,44,84,20400.63,Orbit Traders,2026-01-31,Low Stock
+ITM-0066,Thermal Printer 66,Consumables,Kolkata WH,East,65,63,6888.05,Delta Supplies,2026-03-10,Healthy
+ITM-0067,USB Hub 67,Furniture,Mumbai WH,West,146,42,24712.58,Orbit Traders,2026-01-24,Healthy
+ITM-0068,Toner Cartridge 68,Consumables,Kolkata WH,East,139,58,17200.12,Metro Industrial,2026-04-03,Healthy
+ITM-0069,USB Hub 69,Consumables,Bangalore WH,South,157,67,10532.95,Delta Supplies,2026-05-04,Healthy
+ITM-0070,Thermal Printer 70,Software Kits,Hyderabad WH,South,28,28,14076.09,Vector Components,2026-03-31,Healthy
+ITM-0071,Thermal Printer 71,Consumables,Mumbai WH,West,101,27,28326.8,Metro Industrial,2026-05-25,Healthy
+ITM-0072,Laptop Dock 72,Software Kits,Mumbai WH,West,37,60,23441.06,Orbit Traders,2026-03-28,Low Stock
+ITM-0073,Service Toolkit 73,Hardware,Bangalore WH,South,180,76,11147.94,Vector Components,2026-05-15,Healthy
+ITM-0074,Packaging Box 74,Furniture,Delhi WH,North,50,50,16918.64,PrimeSource,2026-03-26,Healthy
+ITM-0075,Router Kit 75,Packaging,Delhi WH,North,81,50,25365.08,Vector Components,2026-03-23,Healthy

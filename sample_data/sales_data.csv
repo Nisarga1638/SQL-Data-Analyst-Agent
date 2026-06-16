@@ -1,0 +1,181 @@
+order_id,order_date,region,city,product,category,customer_segment,customer_name,sales_rep,revenue,quantity,discount,profit,channel
+SO-00001,2025-07-09,North,Delhi,Tablet,Hardware,Enterprise,Nimbus Infra,Ananya Rao,105280.0,4,0.06,22635.2,Direct
+SO-00002,2025-08-17,North,Jaipur,Printer,Hardware,Healthcare,Prime Logistics,Amit Verma,27590.0,1,0.11,4207.47,Online
+SO-00003,2025-09-23,West,Mumbai,Keyboard,Hardware,SMB,Summit Bank,Ananya Rao,29295.0,7,0.07,7689.94,Direct
+SO-00004,2025-10-12,East,Kolkata,CRM Subscription,Software,Government,Nimbus Infra,Ananya Rao,238000.0,5,0.15,91035.0,Online
+SO-00005,2025-11-07,West,Ahmedabad,Office Chair,Furniture,SMB,Nova Systems,Rahul Mehta,24250.0,2,0.03,4668.12,Direct
+SO-00006,2025-12-21,East,Patna,Support Package,Services,Retail,Summit Health,Farhan Khan,205200.0,6,0.05,67203.0,Online
+SO-00007,2026-01-24,North,Jaipur,Implementation Service,Services,Government,Nova Logistics,Farhan Khan,349600.0,4,0.05,104006.0,Partner
+SO-00008,2026-02-26,North,Jaipur,Laptop,Hardware,Enterprise,Summit Bank,Rahul Mehta,430560.0,6,0.08,86112.0,Online
+SO-00009,2026-03-15,East,Guwahati,Desk,Furniture,SMB,Nova Infra,Neha Shah,60630.0,3,0.06,10610.25,Partner
+SO-00010,2026-04-17,West,Pune,Keyboard,Hardware,Enterprise,Nimbus Foods,Farhan Khan,34920.0,8,0.03,9515.7,Direct
+SO-00011,2026-05-13,East,Kolkata,Cloud Storage,Software,Healthcare,Apex Systems,Farhan Khan,302400.0,8,0.1,110376.0,Online
+SO-00012,2026-06-10,West,Ahmedabad,Monitor,Hardware,Enterprise,Nova Foods,Neha Shah,146300.0,7,0.05,33283.25,Direct
+SO-00013,2025-07-12,West,Pune,Keyboard,Hardware,Healthcare,Apex Bank,Amit Verma,12015.0,3,0.11,3033.79,Direct
+SO-00014,2025-08-08,North,Lucknow,Network Router,Hardware,Healthcare,Nimbus Systems,Farhan Khan,17390.0,1,0.06,3391.05,Partner
+SO-00015,2025-09-22,North,Jaipur,Keyboard,Hardware,SMB,Nova Infra,Rahul Mehta,29880.0,8,0.17,7096.5,Online
+SO-00016,2025-10-22,South,Hyderabad,Cloud Storage,Software,Healthcare,Pioneer Systems,Rahul Mehta,229320.0,6,0.09,84275.1,Direct
+SO-00017,2025-11-19,North,Lucknow,Laptop,Hardware,Enterprise,Nimbus Retail,Rahul Mehta,277680.0,4,0.11,53453.4,Direct
+SO-00018,2025-12-17,North,Lucknow,Monitor,Hardware,Government,Summit Foods,Farhan Khan,82720.0,4,0.06,18612.0,Online
+SO-00019,2026-01-26,East,Bhubaneswar,Support Package,Services,Enterprise,Prime Bank,Amit Verma,239400.0,7,0.05,78403.5,Partner
+SO-00020,2026-02-21,East,Kolkata,Desk,Furniture,Retail,Nimbus Logistics,Rahul Mehta,41710.0,2,0.03,7612.07,Direct
+SO-00021,2026-03-06,East,Bhubaneswar,Cloud Storage,Software,Enterprise,Pioneer Systems,Ananya Rao,191100.0,5,0.09,70229.25,Online
+SO-00022,2026-04-06,North,Delhi,Printer,Hardware,SMB,Prime Retail,Rahul Mehta,195300.0,7,0.1,30271.5,Partner
+SO-00023,2026-05-26,North,Chandigarh,Network Router,Hardware,Healthcare,Pioneer Foods,Rahul Mehta,137640.0,8,0.07,26495.7,Partner
+SO-00024,2026-06-24,South,Bangalore,Office Chair,Furniture,Enterprise,Apex Digital,Neha Shah,9750.0,1,0.22,1413.75,Online
+SO-00025,2025-07-03,South,Bangalore,Implementation Service,Services,Enterprise,Summit Infra,Ananya Rao,267720.0,3,0.03,80985.3,Online
+SO-00026,2025-08-03,South,Bangalore,Office Chair,Furniture,Healthcare,Urban Health,Rahul Mehta,76125.0,7,0.13,12750.94,Online
+SO-00027,2025-09-13,West,Pune,Network Router,Hardware,Retail,Pioneer Bank,Ananya Rao,48285.0,3,0.13,8570.59,Direct
+SO-00028,2025-10-18,East,Kolkata,Monitor,Hardware,SMB,Urban Systems,Rahul Mehta,79200.0,4,0.1,17028.0,Partner
+SO-00029,2025-11-27,West,Pune,Support Package,Services,Healthcare,Apex Health,Farhan Khan,158400.0,5,0.12,49104.0,Direct
+SO-00030,2025-12-04,South,Hyderabad,Monitor,Hardware,Healthcare,Summit Bank,Rahul Mehta,62040.0,3,0.06,13959.0,Online
+SO-00031,2026-01-02,West,Surat,Network Router,Hardware,Retail,Apex Retail,Kavya Iyer,32560.0,2,0.12,5860.8,Direct
+SO-00032,2026-02-15,West,Pune,Tablet,Hardware,Enterprise,Nimbus Foods,Neha Shah,174440.0,7,0.11,35324.1,Direct
+SO-00033,2026-03-05,West,Pune,Cloud Storage,Software,Enterprise,Urban Logistics,Farhan Khan,39060.0,1,0.07,14549.85,Direct
+SO-00034,2026-04-14,North,Lucknow,Implementation Service,Services,SMB,Vertex Foods,Amit Verma,229080.0,3,0.17,61278.9,Direct
+SO-00035,2026-05-26,South,Hyderabad,Cloud Storage,Software,Enterprise,Prime Retail,Amit Verma,72240.0,2,0.14,25645.2,Direct
+SO-00036,2026-06-10,South,Kochi,CRM Subscription,Software,SMB,Prime Bank,Kavya Iyer,96320.0,2,0.14,37083.2,Direct
+SO-00037,2025-07-17,West,Ahmedabad,Desk,Furniture,Healthcare,Urban Retail,Ananya Rao,130935.0,7,0.13,20622.26,Partner
+SO-00038,2025-08-04,South,Hyderabad,Laptop,Hardware,Retail,Prime Systems,Amit Verma,502320.0,7,0.08,100464.0,Online
+SO-00039,2025-09-23,South,Hyderabad,Laptop,Hardware,Healthcare,Summit Bank,Amit Verma,535080.0,7,0.02,115042.2,Direct
+SO-00040,2025-10-04,West,Ahmedabad,Desk,Furniture,Government,Urban Infra,Farhan Khan,96750.0,5,0.1,15963.75,Partner
+SO-00041,2025-11-22,South,Chennai,Cloud Storage,Software,SMB,Nova Infra,Neha Shah,255780.0,7,0.13,91441.35,Direct
+SO-00042,2025-12-14,West,Ahmedabad,Printer,Hardware,Government,Summit Digital,Farhan Khan,169260.0,6,0.09,26658.45,Direct
+SO-00043,2026-01-22,North,Lucknow,Implementation Service,Services,SMB,Nova Logistics,Rahul Mehta,535440.0,6,0.03,161970.6,Direct
+SO-00044,2026-02-16,North,Delhi,Printer,Hardware,Healthcare,Summit Infra,Amit Verma,56420.0,2,0.09,8886.15,Partner
+SO-00045,2026-03-23,South,Chennai,Desk,Furniture,Enterprise,Prime Logistics,Rahul Mehta,18060.0,1,0.16,2709.0,Online
+SO-00046,2026-04-08,East,Kolkata,Implementation Service,Services,Government,Urban Digital,Neha Shah,167440.0,2,0.09,48139.0,Online
+SO-00047,2026-05-24,East,Guwahati,Keyboard,Hardware,SMB,Nova Digital,Farhan Khan,32760.0,8,0.09,8435.7,Direct
+SO-00048,2026-06-23,West,Surat,Monitor,Hardware,Retail,Urban Systems,Rahul Mehta,103400.0,5,0.06,23265.0,Direct
+SO-00049,2025-07-05,South,Kochi,Tablet,Hardware,Government,Urban Digital,Amit Verma,108640.0,4,0.03,24172.4,Direct
+SO-00050,2025-08-25,South,Kochi,Cloud Storage,Software,Healthcare,Prime Digital,Ananya Rao,35280.0,1,0.16,12348.0,Partner
+SO-00051,2025-09-18,West,Surat,Cloud Storage,Software,Retail,Prime Digital,Ananya Rao,151200.0,4,0.1,55188.0,Partner
+SO-00052,2025-10-06,West,Surat,Tablet,Hardware,Healthcare,Apex Infra,Neha Shah,185920.0,8,0.17,34860.0,Online
+SO-00053,2025-11-14,North,Delhi,Desk,Furniture,SMB,Apex Health,Amit Verma,54180.0,3,0.16,8127.0,Partner
+SO-00054,2025-12-11,South,Kochi,CRM Subscription,Software,Government,Nova Systems,Amit Verma,368480.0,7,0.06,149234.4,Direct
+SO-00055,2026-01-21,North,Lucknow,Printer,Hardware,Enterprise,Apex Logistics,Rahul Mehta,53320.0,2,0.14,7731.4,Direct
+SO-00056,2026-02-16,South,Chennai,Keyboard,Hardware,SMB,Pioneer Health,Kavya Iyer,8010.0,2,0.11,2022.53,Direct
+SO-00057,2026-03-04,North,Jaipur,Network Router,Hardware,Healthcare,Prime Infra,Farhan Khan,15355.0,1,0.17,2571.96,Direct
+SO-00058,2026-04-23,North,Jaipur,Monitor,Hardware,Healthcare,Nimbus Retail,Kavya Iyer,92400.0,5,0.16,18480.0,Online
+SO-00059,2026-05-17,East,Patna,Monitor,Hardware,Government,Pioneer Systems,Amit Verma,129360.0,6,0.02,30399.6,Partner
+SO-00060,2026-06-06,East,Bhubaneswar,Cloud Storage,Software,Healthcare,Pioneer Digital,Amit Verma,184800.0,5,0.12,66528.0,Online
+SO-00061,2025-07-27,West,Ahmedabad,Printer,Hardware,Government,Summit Digital,Neha Shah,58280.0,2,0.06,9616.2,Online
+SO-00062,2025-08-16,East,Patna,Laptop,Hardware,SMB,Urban Health,Kavya Iyer,444600.0,6,0.05,92254.5,Partner
+SO-00063,2025-09-07,West,Mumbai,Implementation Service,Services,Government,Pioneer Logistics,Farhan Khan,172960.0,2,0.06,51023.2,Partner
+SO-00064,2025-10-03,East,Guwahati,Laptop,Hardware,SMB,Nova Bank,Amit Verma,366600.0,5,0.06,75153.0,Online
+SO-00065,2025-11-18,West,Surat,Tablet,Hardware,Government,Nova Health,Kavya Iyer,154560.0,6,0.08,32457.6,Direct
+SO-00066,2025-12-04,North,Jaipur,CRM Subscription,Software,Government,Nova Health,Ananya Rao,159600.0,3,0.05,65037.0,Direct
+SO-00067,2026-01-06,West,Pune,CRM Subscription,Software,Healthcare,Vertex Health,Ananya Rao,274400.0,5,0.02,113876.0,Direct
+SO-00068,2026-02-25,West,Pune,Desk,Furniture,Enterprise,Nova Digital,Amit Verma,165120.0,8,0.04,29721.6,Partner
+SO-00069,2026-03-09,West,Pune,Laptop,Hardware,Enterprise,Prime Digital,Ananya Rao,599040.0,8,0.04,125798.4,Online
+SO-00070,2026-04-26,North,Jaipur,Keyboard,Hardware,SMB,Nimbus Infra,Neha Shah,21825.0,5,0.03,5947.31,Online
+SO-00071,2026-05-15,South,Kochi,Support Package,Services,Government,Nova Retail,Neha Shah,54720.0,2,0.24,15321.6,Online
+SO-00072,2026-06-07,North,Jaipur,Desk,Furniture,SMB,Summit Foods,Neha Shah,93525.0,5,0.13,14730.19,Direct
+SO-00073,2025-07-15,South,Bangalore,Cloud Storage,Software,SMB,Nova Health,Farhan Khan,312480.0,8,0.07,116398.8,Partner
+SO-00074,2025-08-26,North,Jaipur,Network Router,Hardware,Healthcare,Summit Foods,Kavya Iyer,67340.0,4,0.09,12626.25,Direct
+SO-00075,2025-09-26,North,Delhi,Keyboard,Hardware,Healthcare,Nova Digital,Ananya Rao,19800.0,5,0.12,4950.0,Partner
+SO-00076,2025-10-17,West,Surat,Network Router,Hardware,Healthcare,Apex Infra,Farhan Khan,134680.0,8,0.09,25252.5,Partner
+SO-00077,2025-11-08,West,Mumbai,Monitor,Hardware,Retail,Apex Foods,Amit Verma,18040.0,1,0.18,3517.8,Online
+SO-00078,2025-12-19,East,Patna,Keyboard,Hardware,Government,Nimbus Digital,Kavya Iyer,27720.0,7,0.12,6930.0,Partner
+SO-00079,2026-01-04,West,Ahmedabad,Desk,Furniture,Government,Nova Infra,Neha Shah,59985.0,3,0.07,10347.41,Direct
+SO-00080,2026-02-09,East,Kolkata,CRM Subscription,Software,Government,Apex Digital,Amit Verma,322560.0,6,0.04,132249.6,Direct
+SO-00081,2026-03-25,South,Hyderabad,Office Chair,Furniture,Enterprise,Summit Health,Neha Shah,88000.0,8,0.12,14960.0,Direct
+SO-00082,2026-04-16,West,Surat,Tablet,Hardware,Healthcare,Summit Foods,Kavya Iyer,54880.0,2,0.02,12348.0,Online
+SO-00083,2026-05-08,North,Chandigarh,Monitor,Hardware,Enterprise,Vertex Digital,Farhan Khan,40040.0,2,0.09,8708.7,Partner
+SO-00084,2026-06-16,West,Surat,Support Package,Services,SMB,Prime Logistics,Neha Shah,131040.0,4,0.09,41605.2,Online
+SO-00085,2025-07-25,South,Bangalore,Network Router,Hardware,Healthcare,Nova Retail,Kavya Iyer,120435.0,7,0.07,23183.74,Online
+SO-00086,2025-08-15,West,Surat,Keyboard,Hardware,Healthcare,Prime Digital,Kavya Iyer,33120.0,8,0.08,8611.2,Direct
+SO-00087,2025-09-25,South,Kochi,Printer,Hardware,Government,Prime Infra,Farhan Khan,210490.0,7,0.03,36309.52,Online
+SO-00088,2025-10-05,South,Kochi,Laptop,Hardware,Government,Nimbus Digital,Ananya Rao,393120.0,6,0.16,70761.6,Online
+SO-00089,2025-11-05,South,Kochi,Desk,Furniture,Retail,Urban Infra,Farhan Khan,38700.0,2,0.1,6385.5,Direct
+SO-00090,2025-12-21,West,Surat,CRM Subscription,Software,Enterprise,Nimbus Logistics,Farhan Khan,376320.0,8,0.16,143001.6,Online
+SO-00091,2026-01-03,West,Pune,Tablet,Hardware,Enterprise,Pioneer Foods,Farhan Khan,160720.0,7,0.18,29733.2,Partner
+SO-00092,2026-02-26,North,Delhi,CRM Subscription,Software,Retail,Prime Foods,Rahul Mehta,52080.0,1,0.07,20962.2,Online
+SO-00093,2026-03-06,East,Bhubaneswar,Keyboard,Hardware,Government,Summit Digital,Neha Shah,7920.0,2,0.12,1980.0,Direct
+SO-00094,2026-04-09,South,Kochi,Desk,Furniture,Enterprise,Pioneer Health,Farhan Khan,161680.0,8,0.06,28294.0,Online
+SO-00095,2026-05-12,South,Bangalore,Support Package,Services,Government,Nova Digital,Kavya Iyer,57600.0,2,0.2,16704.0,Direct
+SO-00096,2026-06-08,East,Guwahati,Monitor,Hardware,Healthcare,Nova Health,Ananya Rao,137060.0,7,0.11,29125.25,Online
+SO-00097,2025-07-19,East,Patna,Laptop,Hardware,Government,Nova Logistics,Neha Shah,64740.0,1,0.17,11491.35,Partner
+SO-00098,2025-08-09,South,Chennai,Office Chair,Furniture,Enterprise,Nova Digital,Ananya Rao,33000.0,3,0.12,5610.0,Online
+SO-00099,2025-09-10,West,Pune,Monitor,Hardware,SMB,Summit Foods,Neha Shah,113520.0,6,0.14,23271.6,Partner
+SO-00100,2025-10-27,West,Pune,Network Router,Hardware,Retail,Urban Systems,Amit Verma,122840.0,8,0.17,20575.7,Direct
+SO-00101,2025-11-24,South,Chennai,Desk,Furniture,Healthcare,Urban Systems,Amit Verma,124915.0,7,0.17,18424.96,Direct
+SO-00102,2025-12-12,West,Mumbai,Support Package,Services,Retail,Nimbus Logistics,Amit Verma,160200.0,5,0.11,50062.5,Direct
+SO-00103,2026-01-03,West,Pune,Desk,Furniture,Retail,Prime Systems,Rahul Mehta,142760.0,8,0.17,21057.1,Direct
+SO-00104,2026-02-04,North,Lucknow,Support Package,Services,Healthcare,Vertex Infra,Amit Verma,67680.0,2,0.06,21996.0,Partner
+SO-00105,2026-03-21,East,Bhubaneswar,Cloud Storage,Software,Healthcare,Prime Health,Ananya Rao,71400.0,2,0.15,25168.5,Online
+SO-00106,2026-04-15,West,Pune,Support Package,Services,Enterprise,Urban Bank,Ananya Rao,120960.0,4,0.16,36288.0,Partner
+SO-00107,2026-05-27,West,Pune,Monitor,Hardware,SMB,Apex Retail,Kavya Iyer,170720.0,8,0.03,39692.4,Direct
+SO-00108,2026-06-27,South,Chennai,Monitor,Hardware,SMB,Urban Foods,Neha Shah,35640.0,2,0.19,6860.7,Direct
+SO-00109,2025-07-18,West,Pune,Keyboard,Hardware,Enterprise,Apex Foods,Ananya Rao,19125.0,5,0.15,4637.81,Partner
+SO-00110,2025-08-06,South,Hyderabad,Laptop,Hardware,Government,Nimbus Systems,Amit Verma,378300.0,5,0.03,80388.75,Partner
+SO-00111,2025-09-17,West,Mumbai,Support Package,Services,Enterprise,Nova Digital,Farhan Khan,119520.0,4,0.17,35557.2,Direct
+SO-00112,2025-10-14,North,Chandigarh,Cloud Storage,Software,Government,Nimbus Systems,Kavya Iyer,75600.0,2,0.1,27594.0,Online
+SO-00113,2025-11-09,South,Bangalore,Keyboard,Hardware,Healthcare,Nova Digital,Neha Shah,24840.0,6,0.08,6458.4,Online
+SO-00114,2025-12-04,East,Kolkata,Tablet,Hardware,SMB,Prime Bank,Amit Verma,101920.0,4,0.09,21148.4,Partner
+SO-00115,2026-01-14,East,Kolkata,CRM Subscription,Software,Retail,Vertex Digital,Ananya Rao,292320.0,6,0.13,113274.0,Direct
+SO-00116,2026-02-04,North,Delhi,Cloud Storage,Software,Healthcare,Apex Bank,Farhan Khan,214200.0,6,0.15,75505.5,Direct
+SO-00117,2026-03-25,East,Patna,Desk,Furniture,Enterprise,Nova Health,Kavya Iyer,126420.0,7,0.16,18963.0,Direct
+SO-00118,2026-04-16,South,Chennai,Desk,Furniture,Retail,Urban Systems,Kavya Iyer,72240.0,4,0.16,10836.0,Online
+SO-00119,2026-05-25,South,Kochi,Implementation Service,Services,Retail,Apex Foods,Kavya Iyer,73600.0,1,0.2,19136.0,Online
+SO-00120,2026-06-01,West,Ahmedabad,CRM Subscription,Software,Healthcare,Prime Systems,Rahul Mehta,141120.0,3,0.16,53625.6,Online
+SO-00121,2025-07-17,North,Delhi,Tablet,Hardware,Government,Urban Foods,Kavya Iyer,103040.0,4,0.08,21638.4,Partner
+SO-00122,2025-08-05,West,Mumbai,Laptop,Hardware,Enterprise,Nimbus Health,Amit Verma,201240.0,3,0.14,37229.4,Online
+SO-00123,2025-09-15,East,Guwahati,Office Chair,Furniture,Healthcare,Nimbus Bank,Amit Verma,82250.0,7,0.06,15216.25,Direct
+SO-00124,2025-10-22,West,Surat,Implementation Service,Services,Government,Apex Retail,Rahul Mehta,446200.0,5,0.03,134975.5,Partner
+SO-00125,2025-11-10,South,Chennai,Network Router,Hardware,Government,Prime Foods,Rahul Mehta,106560.0,6,0.04,21312.0,Partner
+SO-00126,2025-12-13,South,Hyderabad,Monitor,Hardware,Government,Nimbus Bank,Neha Shah,20020.0,1,0.09,4354.35,Partner
+SO-00127,2026-01-04,East,Guwahati,Network Router,Hardware,Retail,Vertex Digital,Farhan Khan,126910.0,7,0.02,26016.55,Partner
+SO-00128,2026-02-08,North,Chandigarh,Monitor,Hardware,Healthcare,Nimbus Infra,Kavya Iyer,137060.0,7,0.11,29125.25,Online
+SO-00129,2026-03-25,West,Pune,CRM Subscription,Software,Enterprise,Summit Bank,Kavya Iyer,162960.0,3,0.03,67221.0,Online
+SO-00130,2026-04-05,South,Chennai,Monitor,Hardware,Healthcare,Vertex Systems,Rahul Mehta,104500.0,5,0.05,23773.75,Online
+SO-00131,2026-05-25,East,Guwahati,Office Chair,Furniture,Healthcare,Urban Bank,Rahul Mehta,87000.0,8,0.13,14572.5,Partner
+SO-00132,2026-06-21,North,Chandigarh,Support Package,Services,Healthcare,Apex Bank,Neha Shah,153000.0,5,0.15,46282.5,Direct
+SO-00133,2025-07-02,West,Surat,Support Package,Services,Retail,Nimbus Systems,Neha Shah,33120.0,1,0.08,10598.4,Online
+SO-00134,2025-08-18,East,Guwahati,Office Chair,Furniture,Healthcare,Summit Bank,Neha Shah,11375.0,1,0.09,2019.06,Partner
+SO-00135,2025-09-04,South,Bangalore,Support Package,Services,Enterprise,Vertex Retail,Rahul Mehta,177120.0,6,0.18,52250.4,Online
+SO-00136,2025-10-17,East,Guwahati,Implementation Service,Services,Retail,Prime Infra,Kavya Iyer,253920.0,3,0.08,73636.8,Online
+SO-00137,2025-11-11,North,Lucknow,Monitor,Hardware,Government,Nova Health,Farhan Khan,39160.0,2,0.11,8321.5,Online
+SO-00138,2025-12-19,South,Hyderabad,Monitor,Hardware,Retail,Prime Foods,Neha Shah,54780.0,3,0.17,10819.05,Online
+SO-00139,2026-01-13,North,Lucknow,Implementation Service,Services,Healthcare,Nimbus Infra,Neha Shah,469200.0,6,0.15,127857.0,Partner
+SO-00140,2026-02-06,North,Lucknow,Network Router,Hardware,Government,Summit Logistics,Rahul Mehta,68820.0,4,0.07,13247.85,Direct
+SO-00141,2026-03-17,North,Lucknow,Monitor,Hardware,Healthcare,Vertex Infra,Rahul Mehta,19140.0,1,0.13,3971.55,Direct
+SO-00142,2026-04-15,South,Chennai,Tablet,Hardware,SMB,Pioneer Health,Farhan Khan,25480.0,1,0.09,5287.1,Partner
+SO-00143,2026-05-26,South,Chennai,Network Router,Hardware,SMB,Urban Digital,Amit Verma,56240.0,4,0.24,8436.0,Partner
+SO-00144,2026-06-27,East,Guwahati,Keyboard,Hardware,SMB,Nova Retail,Farhan Khan,15300.0,4,0.15,3710.25,Partner
+SO-00145,2025-07-17,West,Mumbai,Tablet,Hardware,SMB,Nova Digital,Neha Shah,52080.0,2,0.07,11067.0,Direct
+SO-00146,2025-08-27,East,Kolkata,Printer,Hardware,Enterprise,Prime Retail,Amit Verma,208320.0,8,0.16,29164.8,Online
+SO-00147,2025-09-03,West,Pune,Cloud Storage,Software,Retail,Nimbus Bank,Rahul Mehta,236880.0,6,0.06,88830.0,Direct
+SO-00148,2025-10-23,North,Lucknow,Support Package,Services,Government,Pioneer Retail,Ananya Rao,92880.0,3,0.14,28328.4,Direct
+SO-00149,2025-11-18,West,Pune,Keyboard,Hardware,Retail,Summit Health,Ananya Rao,30240.0,7,0.04,8164.8,Direct
+SO-00150,2025-12-26,South,Kochi,Desk,Furniture,Government,Apex Logistics,Farhan Khan,166840.0,8,0.03,30448.3,Direct
+SO-00151,2026-01-20,West,Surat,Laptop,Hardware,Government,Vertex Systems,Neha Shah,439920.0,6,0.06,90183.6,Partner
+SO-00152,2026-02-16,North,Delhi,Cloud Storage,Software,Retail,Nova Retail,Kavya Iyer,36960.0,1,0.12,13305.6,Direct
+SO-00153,2026-03-22,West,Pune,Tablet,Hardware,Retail,Vertex Retail,Kavya Iyer,48160.0,2,0.14,9391.2,Online
+SO-00154,2026-04-15,West,Pune,Desk,Furniture,SMB,Nimbus Digital,Ananya Rao,151360.0,8,0.12,24217.6,Partner
+SO-00155,2026-05-02,South,Bangalore,Printer,Hardware,Healthcare,Prime Digital,Kavya Iyer,69750.0,3,0.25,8195.62,Direct
+SO-00156,2026-06-25,South,Hyderabad,CRM Subscription,Software,Retail,Nova Systems,Kavya Iyer,42560.0,1,0.24,15321.6,Partner
+SO-00157,2025-07-11,East,Guwahati,Cloud Storage,Software,Government,Urban Health,Ananya Rao,113400.0,3,0.1,41391.0,Online
+SO-00158,2025-08-20,East,Kolkata,Cloud Storage,Software,Retail,Nimbus Systems,Kavya Iyer,112140.0,3,0.11,40650.75,Online
+SO-00159,2025-09-20,West,Ahmedabad,Support Package,Services,Government,Urban Digital,Ananya Rao,239400.0,7,0.05,78403.5,Online
+SO-00160,2025-10-21,West,Surat,Network Router,Hardware,Government,Urban Foods,Ananya Rao,17945.0,1,0.03,3633.86,Direct
+SO-00161,2025-11-03,East,Kolkata,Keyboard,Hardware,Retail,Urban Infra,Neha Shah,15480.0,4,0.14,3792.6,Direct
+SO-00162,2025-12-12,South,Kochi,CRM Subscription,Software,Healthcare,Vertex Bank,Amit Verma,385280.0,8,0.14,148332.8,Partner
+SO-00163,2026-01-01,West,Pune,Monitor,Hardware,Government,Nimbus Health,Kavya Iyer,59400.0,3,0.1,12771.0,Online
+SO-00164,2026-02-10,East,Bhubaneswar,Office Chair,Furniture,SMB,Nimbus Digital,Rahul Mehta,95000.0,8,0.05,17812.5,Online
+SO-00165,2026-03-11,East,Kolkata,Desk,Furniture,Healthcare,Nova Health,Rahul Mehta,112230.0,6,0.13,17676.22,Online
+SO-00166,2026-04-08,South,Hyderabad,Implementation Service,Services,SMB,Summit Digital,Ananya Rao,150880.0,2,0.18,39983.2,Partner
+SO-00167,2026-05-05,West,Surat,Implementation Service,Services,Government,Pioneer Infra,Amit Verma,178480.0,2,0.03,53990.2,Online
+SO-00168,2026-06-21,North,Jaipur,CRM Subscription,Software,Healthcare,Urban Foods,Neha Shah,101920.0,2,0.09,40513.2,Online
+SO-00169,2025-07-17,South,Chennai,Cloud Storage,Software,Healthcare,Vertex Health,Rahul Mehta,35700.0,1,0.15,12584.25,Direct
+SO-00170,2025-08-17,West,Pune,CRM Subscription,Software,Retail,Summit Health,Rahul Mehta,235200.0,5,0.16,89376.0,Online
+SO-00171,2025-09-21,West,Mumbai,Implementation Service,Services,Healthcare,Vertex Foods,Farhan Khan,245640.0,3,0.11,69393.3,Online
+SO-00172,2025-10-03,West,Mumbai,Laptop,Hardware,Healthcare,Nova Logistics,Neha Shah,64740.0,1,0.17,11491.35,Partner
+SO-00173,2025-11-18,North,Chandigarh,Desk,Furniture,Retail,Pioneer Logistics,Farhan Khan,94600.0,5,0.12,15136.0,Partner
+SO-00174,2025-12-23,West,Surat,Monitor,Hardware,Government,Pioneer Digital,Rahul Mehta,20900.0,1,0.05,4754.75,Partner
+SO-00175,2026-01-11,South,Hyderabad,Tablet,Hardware,SMB,Urban Systems,Kavya Iyer,137760.0,6,0.18,25485.6,Direct
+SO-00176,2026-02-15,East,Kolkata,Network Router,Hardware,Enterprise,Nova Infra,Neha Shah,71040.0,4,0.04,14208.0,Partner
+SO-00177,2026-03-19,South,Chennai,CRM Subscription,Software,SMB,Pioneer Digital,Amit Verma,319200.0,6,0.05,130074.0,Partner
+SO-00178,2026-04-13,East,Kolkata,Monitor,Hardware,SMB,Urban Retail,Ananya Rao,146080.0,8,0.17,28850.8,Partner
+SO-00179,2026-05-18,East,Guwahati,Network Router,Hardware,Government,Vertex Health,Farhan Khan,15540.0,1,0.16,2641.8,Partner
+SO-00180,2026-06-13,East,Patna,Laptop,Hardware,SMB,Urban Health,Ananya Rao,69420.0,1,0.11,13363.35,Partner

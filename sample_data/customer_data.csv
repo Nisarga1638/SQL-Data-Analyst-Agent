@@ -1,0 +1,71 @@
+customer_id,customer_name,segment,region,city,industry,annual_revenue,total_orders,churn_risk,account_owner
+CUST-0001,Urban Bank 1,Enterprise,East,Patna,Healthcare,4540169.03,92,0.15,Neha Shah
+CUST-0002,Nova Retail 2,Retail,South,Kochi,Manufacturing,1174081.07,11,0.51,Amit Verma
+CUST-0003,Urban Bank 3,Government,East,Guwahati,Technology,7814338.05,27,0.09,Neha Shah
+CUST-0004,Meridian Logistics 4,Government,South,Bangalore,Healthcare,2174407.31,61,0.41,Kavya Iyer
+CUST-0005,Pioneer Systems 5,SMB,North,Jaipur,Logistics,7163966.24,80,0.32,Farhan Khan
+CUST-0006,Summit Retail 6,Retail,North,Chandigarh,Healthcare,5362005.88,40,0.13,Ananya Rao
+CUST-0007,Pioneer Systems 7,Retail,West,Ahmedabad,Retail,4757327.33,65,0.09,Rahul Mehta
+CUST-0008,Meridian Foods 8,Retail,South,Hyderabad,Retail,863470.9,59,0.25,Ananya Rao
+CUST-0009,Pioneer Health 9,SMB,South,Chennai,Technology,4870464.93,12,0.24,Kavya Iyer
+CUST-0010,Prime Infra 10,Healthcare,North,Chandigarh,Retail,2882617.16,44,0.03,Rahul Mehta
+CUST-0011,Nimbus Systems 11,Enterprise,South,Kochi,Technology,5954872.56,3,0.65,Neha Shah
+CUST-0012,Zenith Bank 12,Healthcare,North,Lucknow,Manufacturing,5515652.3,42,0.21,Ananya Rao
+CUST-0013,Vertex Infra 13,Retail,South,Kochi,Healthcare,1216505.22,5,0.36,Rahul Mehta
+CUST-0014,Vertex Digital 14,SMB,West,Ahmedabad,Financial Services,8194669.79,41,0.12,Amit Verma
+CUST-0015,Pioneer Systems 15,Retail,East,Bhubaneswar,Healthcare,2583920.3,41,0.39,Rahul Mehta
+CUST-0016,Nova Motors 16,Government,East,Kolkata,Manufacturing,7617007.24,25,0.23,Rahul Mehta
+CUST-0017,Urban Digital 17,Government,West,Mumbai,Technology,410401.73,84,0.13,Neha Shah
+CUST-0018,Pioneer Retail 18,Enterprise,North,Lucknow,Financial Services,2661474.28,86,0.19,Ananya Rao
+CUST-0019,Pioneer Systems 19,Healthcare,South,Hyderabad,Financial Services,3883879.2,10,0.28,Rahul Mehta
+CUST-0020,Meridian Logistics 20,Healthcare,East,Guwahati,Technology,497956.71,4,0.34,Farhan Khan
+CUST-0021,Prime Systems 21,Healthcare,North,Jaipur,Retail,3457322.28,78,0.39,Ananya Rao
+CUST-0022,Zenith Infra 22,Healthcare,West,Mumbai,Healthcare,7561526.22,38,0.16,Rahul Mehta
+CUST-0023,Meridian Bank 23,Government,East,Patna,Financial Services,365058.7,92,0.29,Kavya Iyer
+CUST-0024,Apex Digital 24,Government,North,Delhi,Healthcare,3472977.07,62,0.33,Kavya Iyer
+CUST-0025,Nova Logistics 25,Healthcare,South,Chennai,Healthcare,6287640.09,39,0.51,Rahul Mehta
+CUST-0026,Summit Logistics 26,Healthcare,West,Pune,Financial Services,312187.26,71,0.09,Kavya Iyer
+CUST-0027,Zenith Retail 27,Retail,West,Ahmedabad,Manufacturing,1439618.14,53,0.19,Ananya Rao
+CUST-0028,Pioneer Bank 28,SMB,North,Delhi,Retail,8393350.68,73,0.24,Kavya Iyer
+CUST-0029,Nova Retail 29,SMB,East,Kolkata,Logistics,6271422.74,56,0.12,Farhan Khan
+CUST-0030,Prime Motors 30,Enterprise,East,Patna,Manufacturing,5430323.05,35,0.06,Amit Verma
+CUST-0031,Urban Bank 31,Government,South,Bangalore,Retail,1204846.83,84,0.27,Kavya Iyer
+CUST-0032,Apex Motors 32,Government,East,Kolkata,Healthcare,2673789.27,52,0.06,Rahul Mehta
+CUST-0033,Nimbus Retail 33,SMB,East,Bhubaneswar,Retail,5731020.73,89,0.43,Kavya Iyer
+CUST-0034,Zenith Logistics 34,Government,North,Delhi,Manufacturing,3368114.86,10,0.48,Rahul Mehta
+CUST-0035,Nimbus Digital 35,Enterprise,North,Delhi,Financial Services,4008757.32,62,0.54,Rahul Mehta
+CUST-0036,Apex Digital 36,SMB,West,Ahmedabad,Technology,5928760.4,56,0.17,Rahul Mehta
+CUST-0037,Apex Infra 37,Retail,West,Surat,Financial Services,1440549.88,37,0.4,Ananya Rao
+CUST-0038,Apex Motors 38,Enterprise,East,Bhubaneswar,Retail,1304284.42,14,0.42,Kavya Iyer
+CUST-0039,Urban Health 39,SMB,North,Jaipur,Retail,5248642.14,88,0.24,Kavya Iyer
+CUST-0040,Nimbus Logistics 40,SMB,East,Kolkata,Technology,5388095.33,11,0.23,Amit Verma
+CUST-0041,Apex Health 41,Government,North,Lucknow,Retail,3483750.67,95,0.41,Rahul Mehta
+CUST-0042,Apex Bank 42,SMB,South,Bangalore,Retail,2854595.07,10,0.57,Ananya Rao
+CUST-0043,Meridian Infra 43,Government,North,Chandigarh,Healthcare,7741801.37,77,0.17,Farhan Khan
+CUST-0044,Prime Infra 44,Government,East,Guwahati,Retail,536819.4,57,0.08,Farhan Khan
+CUST-0045,Summit Foods 45,SMB,East,Bhubaneswar,Technology,6166450.2,89,0.45,Neha Shah
+CUST-0046,Zenith Health 46,Healthcare,East,Guwahati,Financial Services,6453248.27,92,0.21,Ananya Rao
+CUST-0047,Prime Foods 47,Retail,West,Pune,Financial Services,4442553.36,13,0.47,Kavya Iyer
+CUST-0048,Zenith Infra 48,Retail,North,Jaipur,Logistics,442038.24,13,0.18,Rahul Mehta
+CUST-0049,Pioneer Foods 49,Government,North,Jaipur,Logistics,3229309.3,53,0.18,Farhan Khan
+CUST-0050,Apex Digital 50,Healthcare,South,Chennai,Healthcare,4814383.84,69,0.47,Amit Verma
+CUST-0051,Pioneer Infra 51,Enterprise,West,Ahmedabad,Healthcare,1631668.5,90,0.23,Rahul Mehta
+CUST-0052,Urban Bank 52,Healthcare,East,Kolkata,Retail,7574149.3,58,0.27,Rahul Mehta
+CUST-0053,Vertex Bank 53,Enterprise,West,Mumbai,Manufacturing,2198797.57,12,0.38,Rahul Mehta
+CUST-0054,Apex Bank 54,Enterprise,East,Patna,Retail,4881515.62,80,0.44,Farhan Khan
+CUST-0055,Prime Retail 55,Government,West,Surat,Technology,799748.06,71,0.32,Rahul Mehta
+CUST-0056,Nova Digital 56,SMB,West,Surat,Financial Services,2911342.44,61,0.31,Kavya Iyer
+CUST-0057,Urban Foods 57,Healthcare,South,Kochi,Healthcare,2097447.3,6,0.63,Rahul Mehta
+CUST-0058,Vertex Bank 58,Enterprise,West,Surat,Technology,4252217.97,15,0.18,Rahul Mehta
+CUST-0059,Nova Systems 59,Enterprise,North,Jaipur,Technology,1938267.4,59,0.06,Kavya Iyer
+CUST-0060,Vertex Health 60,Government,North,Jaipur,Technology,4799586.63,3,0.4,Kavya Iyer
+CUST-0061,Nova Digital 61,Retail,East,Kolkata,Logistics,7235183.49,91,0.76,Kavya Iyer
+CUST-0062,Pioneer Motors 62,Government,South,Kochi,Healthcare,6643135.16,37,0.15,Ananya Rao
+CUST-0063,Nimbus Bank 63,SMB,West,Ahmedabad,Logistics,820676.4,53,0.44,Ananya Rao
+CUST-0064,Vertex Retail 64,Retail,West,Mumbai,Healthcare,6190380.93,85,0.77,Ananya Rao
+CUST-0065,Nova Infra 65,Enterprise,West,Surat,Financial Services,2605198.59,25,0.29,Rahul Mehta
+CUST-0066,Apex Motors 66,Government,North,Delhi,Manufacturing,2653212.46,6,0.3,Ananya Rao
+CUST-0067,Zenith Motors 67,Healthcare,East,Bhubaneswar,Healthcare,3514890.7,81,0.26,Farhan Khan
+CUST-0068,Nova Motors 68,Retail,South,Bangalore,Manufacturing,845237.61,62,0.31,Kavya Iyer
+CUST-0069,Pioneer Digital 69,Retail,West,Ahmedabad,Financial Services,8312480.13,76,0.65,Rahul Mehta
+CUST-0070,Prime Foods 70,Healthcare,West,Pune,Manufacturing,7701300.87,82,0.22,Rahul Mehta

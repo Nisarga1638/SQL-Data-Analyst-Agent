@@ -1,0 +1,378 @@
+{
+  "Sales Data": {
+    "dataset_name": "Sales Data",
+    "business_description": "Mock order-level sales data for revenue, profit, product, region, channel, city, and customer segment analysis.",
+    "table_name": "sales_data",
+    "csv_file": "sales_data.csv",
+    "columns": [
+      "order_id",
+      "order_date",
+      "region",
+      "city",
+      "product",
+      "category",
+      "customer_segment",
+      "customer_name",
+      "sales_rep",
+      "revenue",
+      "quantity",
+      "discount",
+      "profit",
+      "channel"
+    ],
+    "column_business_names": {
+      "order_id": "Order ID",
+      "order_date": "Order Date",
+      "region": "Region",
+      "city": "City",
+      "product": "Product",
+      "category": "Category",
+      "customer_segment": "Customer Segment",
+      "customer_name": "Customer Name",
+      "sales_rep": "Sales Representative",
+      "revenue": "Revenue",
+      "quantity": "Quantity Sold",
+      "discount": "Discount",
+      "profit": "Profit",
+      "channel": "Sales Channel"
+    },
+    "column_descriptions": {
+      "order_id": "Unique mock order identifier.",
+      "order_date": "Date on which the order was booked.",
+      "region": "Sales geography grouped as North, South, East, or West.",
+      "city": "Customer city associated with the order.",
+      "product": "Product or service sold.",
+      "category": "Product category used for portfolio analysis.",
+      "customer_segment": "Business segment such as Enterprise, SMB, Retail, or Government.",
+      "customer_name": "Mock customer account name.",
+      "sales_rep": "Mock sales owner for the order.",
+      "revenue": "Net sales revenue after discount.",
+      "quantity": "Units sold.",
+      "discount": "Discount percentage applied to the order.",
+      "profit": "Estimated profit amount.",
+      "channel": "Route to market such as Direct, Partner, or Online."
+    },
+    "sensitive_columns": [
+      "customer_name",
+      "sales_rep"
+    ],
+    "allowed_metrics": [
+      "SUM(revenue)",
+      "SUM(profit)",
+      "SUM(quantity)",
+      "AVG(discount)"
+    ],
+    "allowed_dimensions": [
+      "region",
+      "city",
+      "product",
+      "category",
+      "customer_segment",
+      "channel",
+      "order_date"
+    ],
+    "sample_questions": [
+      "Show revenue by region",
+      "Show monthly revenue trend",
+      "Top 5 products by revenue",
+      "Revenue by customer segment",
+      "Which customer segment has highest revenue?",
+      "Why did sales drop in South region?",
+      "Drill down into South",
+      "Show by city"
+    ],
+    "glossary": {
+      "Revenue": "SUM(revenue)",
+      "Profit": "SUM(profit)",
+      "Quantity Sold": "SUM(quantity)",
+      "Average Discount": "AVG(discount)",
+      "Region": "region",
+      "Customer Segment": "customer_segment",
+      "Monthly Trend": "Group by month extracted from order_date"
+    }
+  },
+  "Inventory Data": {
+    "dataset_name": "Inventory Data",
+    "business_description": "Mock inventory availability data by warehouse, region, supplier, category, stock quantity, reorder threshold, and stock status.",
+    "table_name": "inventory_data",
+    "csv_file": "inventory_data.csv",
+    "columns": [
+      "item_id",
+      "item_name",
+      "category",
+      "warehouse",
+      "region",
+      "stock_quantity",
+      "reorder_level",
+      "unit_cost",
+      "supplier_name",
+      "last_restock_date",
+      "stock_status"
+    ],
+    "column_business_names": {
+      "item_id": "Item ID",
+      "item_name": "Item Name",
+      "category": "Category",
+      "warehouse": "Warehouse",
+      "region": "Region",
+      "stock_quantity": "Stock Quantity",
+      "reorder_level": "Reorder Level",
+      "unit_cost": "Unit Cost",
+      "supplier_name": "Supplier",
+      "last_restock_date": "Last Restock Date",
+      "stock_status": "Stock Status"
+    },
+    "column_descriptions": {
+      "item_id": "Unique mock inventory item identifier.",
+      "item_name": "Inventory item name.",
+      "category": "Inventory category.",
+      "warehouse": "Warehouse where the item is stored.",
+      "region": "Region served by the warehouse.",
+      "stock_quantity": "Current available stock.",
+      "reorder_level": "Threshold below which replenishment is recommended.",
+      "unit_cost": "Mock unit acquisition cost.",
+      "supplier_name": "Mock supplier name.",
+      "last_restock_date": "Most recent restock date.",
+      "stock_status": "Derived stock health label."
+    },
+    "sensitive_columns": [
+      "supplier_name"
+    ],
+    "allowed_metrics": [
+      "SUM(stock_quantity)",
+      "SUM(stock_quantity * unit_cost)"
+    ],
+    "allowed_dimensions": [
+      "category",
+      "warehouse",
+      "region",
+      "stock_status"
+    ],
+    "sample_questions": [
+      "Show low stock items",
+      "Show stock by warehouse",
+      "Show inventory value by category"
+    ],
+    "glossary": {
+      "Total Stock": "SUM(stock_quantity)",
+      "Low Stock": "stock_quantity below reorder_level",
+      "Inventory Value": "stock_quantity * unit_cost"
+    }
+  },
+  "Customer Data": {
+    "dataset_name": "Customer Data",
+    "business_description": "Mock customer account data for segment, industry, revenue band, total orders, churn risk, geography, and account ownership.",
+    "table_name": "customer_data",
+    "csv_file": "customer_data.csv",
+    "columns": [
+      "customer_id",
+      "customer_name",
+      "segment",
+      "region",
+      "city",
+      "industry",
+      "annual_revenue",
+      "total_orders",
+      "churn_risk",
+      "account_owner"
+    ],
+    "column_business_names": {
+      "customer_id": "Customer ID",
+      "customer_name": "Customer Name",
+      "segment": "Segment",
+      "region": "Region",
+      "city": "City",
+      "industry": "Industry",
+      "annual_revenue": "Annual Revenue",
+      "total_orders": "Total Orders",
+      "churn_risk": "Churn Risk",
+      "account_owner": "Account Owner"
+    },
+    "column_descriptions": {
+      "customer_id": "Unique mock customer identifier.",
+      "customer_name": "Mock customer account name.",
+      "segment": "Customer segment.",
+      "region": "Customer region.",
+      "city": "Customer city.",
+      "industry": "Customer industry.",
+      "annual_revenue": "Mock annual revenue associated with the account.",
+      "total_orders": "Total mock historical orders.",
+      "churn_risk": "Risk score from 0 to 1 where higher means greater churn risk.",
+      "account_owner": "Internal account owner."
+    },
+    "sensitive_columns": [
+      "customer_id",
+      "account_owner"
+    ],
+    "allowed_metrics": [
+      "COUNT(*)",
+      "SUM(annual_revenue)",
+      "AVG(churn_risk)"
+    ],
+    "allowed_dimensions": [
+      "segment",
+      "region",
+      "city",
+      "industry"
+    ],
+    "sample_questions": [
+      "Show customers by region",
+      "Show churn risk customers",
+      "Show top customers by annual revenue"
+    ],
+    "glossary": {
+      "Customer Count": "COUNT(*)",
+      "Churn Risk": "Higher churn_risk means higher likelihood of churn",
+      "Annual Revenue": "annual_revenue"
+    }
+  },
+  "Finance Data": {
+    "dataset_name": "Finance Data",
+    "business_description": "Mock expense transactions for spend, budget, variance, department, cost center, expense category, region, and owner analysis.",
+    "table_name": "finance_data",
+    "csv_file": "finance_data.csv",
+    "columns": [
+      "transaction_id",
+      "transaction_date",
+      "department",
+      "cost_center",
+      "expense_category",
+      "amount",
+      "budget_amount",
+      "variance",
+      "region",
+      "owner"
+    ],
+    "column_business_names": {
+      "transaction_id": "Transaction ID",
+      "transaction_date": "Transaction Date",
+      "department": "Department",
+      "cost_center": "Cost Center",
+      "expense_category": "Expense Category",
+      "amount": "Spend Amount",
+      "budget_amount": "Budget Amount",
+      "variance": "Budget Variance",
+      "region": "Region",
+      "owner": "Owner"
+    },
+    "column_descriptions": {
+      "transaction_id": "Unique mock finance transaction identifier.",
+      "transaction_date": "Date of expense transaction.",
+      "department": "Department accountable for spend.",
+      "cost_center": "Cost center code.",
+      "expense_category": "Expense category.",
+      "amount": "Actual expense amount.",
+      "budget_amount": "Allocated budget for the transaction category.",
+      "variance": "amount minus budget_amount.",
+      "region": "Region associated with the cost.",
+      "owner": "Internal budget owner."
+    },
+    "sensitive_columns": [
+      "owner"
+    ],
+    "allowed_metrics": [
+      "SUM(amount)",
+      "SUM(budget_amount)",
+      "SUM(variance)"
+    ],
+    "allowed_dimensions": [
+      "department",
+      "cost_center",
+      "expense_category",
+      "region",
+      "transaction_date"
+    ],
+    "sample_questions": [
+      "Show spend by department",
+      "Show budget variance by department",
+      "Show expense by category",
+      "Show high-risk cost categories"
+    ],
+    "glossary": {
+      "Total Spend": "SUM(amount)",
+      "Budget Variance": "SUM(amount - budget_amount)",
+      "Over Budget": "amount greater than budget_amount"
+    }
+  },
+  "Sales Data 2": {
+    "dataset_name": "Sales Data 2",
+    "business_description": "Uploaded CSV dataset registered for prototype analysis.",
+    "table_name": "sales_data_2",
+    "csv_file": "sales_data_2.csv",
+    "columns": [
+      "order_id",
+      "order_date",
+      "region",
+      "city",
+      "product",
+      "category",
+      "customer_segment",
+      "customer_name",
+      "sales_rep",
+      "revenue",
+      "quantity",
+      "discount",
+      "profit",
+      "channel"
+    ],
+    "column_business_names": {
+      "order_id": "Order Id",
+      "order_date": "Order Date",
+      "region": "Region",
+      "city": "City",
+      "product": "Product",
+      "category": "Category",
+      "customer_segment": "Customer Segment",
+      "customer_name": "Customer Name",
+      "sales_rep": "Sales Rep",
+      "revenue": "Revenue",
+      "quantity": "Quantity",
+      "discount": "Discount",
+      "profit": "Profit",
+      "channel": "Channel"
+    },
+    "column_descriptions": {
+      "order_id": "Uploaded CSV column.",
+      "order_date": "Uploaded CSV column.",
+      "region": "Uploaded CSV column.",
+      "city": "Uploaded CSV column.",
+      "product": "Uploaded CSV column.",
+      "category": "Uploaded CSV column.",
+      "customer_segment": "Uploaded CSV column.",
+      "customer_name": "Uploaded CSV column.",
+      "sales_rep": "Uploaded CSV column.",
+      "revenue": "Uploaded CSV column.",
+      "quantity": "Uploaded CSV column.",
+      "discount": "Uploaded CSV column.",
+      "profit": "Uploaded CSV column.",
+      "channel": "Uploaded CSV column."
+    },
+    "sensitive_columns": [],
+    "allowed_metrics": [
+      "SUM(revenue)",
+      "SUM(quantity)",
+      "SUM(discount)",
+      "SUM(profit)"
+    ],
+    "allowed_dimensions": [
+      "order_id",
+      "order_date",
+      "region",
+      "city",
+      "product",
+      "category",
+      "customer_segment",
+      "customer_name",
+      "sales_rep",
+      "channel"
+    ],
+    "sample_questions": [
+      "Preview this dataset",
+      "Show row count"
+    ],
+    "glossary": {
+      "Uploaded Dataset": "CSV file uploaded by Admin for demo use.",
+      "Row Count": "COUNT(*)"
+    }
+  }
+}
